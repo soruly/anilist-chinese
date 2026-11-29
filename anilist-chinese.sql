@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict hpbqEEAthgzQ11xGL2535O86lxZhyBFEl5ZADrjr93yDD8eozC7G3cQwfPJd76Z
+\restrict IGFGyFU77qmG1b0WkDno1w1LrnGYxSedC6ZlmfDDM1iF0YKaAUkenAgaSieVOAq
 
 -- Dumped from database version 18.7 (Debian 18.7-1.pgdg13+2)
 -- Dumped by pg_dump version 18.7 (Debian 18.7-1.pgdg13+2)
@@ -8787,5 +8787,5 @@ ALTER TABLE ONLY public.anilist_chinese
 -- PostgreSQL database dump complete
 --
 
-\unrestrict hpbqEEAthgzQ11xGL2535O86lxZhyBFEl5ZADrjr93yDD8eozC7G3cQwfPJd76Z
+\unrestrict IGFGyFU77qmG1b0WkDno1w1LrnGYxSedC6ZlmfDDM1iF0YKaAUkenAgaSieVOAq
 
