@@ -27,10 +27,10 @@
     "postgre": "^0.1.8"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
-    "postgres": "^4.1.1"
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "postgres": "^4.2.0"
   },
   "engines": {
     "node": ">=24"
