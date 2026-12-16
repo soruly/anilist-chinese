@@ -2,10 +2,10 @@
 -- PostgreSQL database dump
 --
 
-\restrict 9vdzcDwRBs4I2B8iSqJAp04OywKxEh7O1A7yDteSRunsdwhJU0gjpqu2l5ItgdK
+\restrict ipzyo6U9TKTWGB7JTqAuPc4DfLyRdtEfEqcfZ8DgH11xu0HGfgIgbRPcAFLC8Cx
 
--- Dumped from database version 18.7 (Debian 18.7-1.pgdg13+2)
--- Dumped by pg_dump version 18.7 (Debian 18.7-1.pgdg13+2)
+-- Dumped from database version 18.7 (Debian 18.7-1.pgdg13+5)
+-- Dumped by pg_dump version 18.7 (Debian 18.7-1.pgdg13+5)
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -8787,5 +8787,5 @@ ALTER TABLE ONLY public.anilist_chinese
 -- PostgreSQL database dump complete
 --
 
-\unrestrict 9vdzcDwRBs4I2B8iSqJAp04OywKxEh7O1A7yDteSRunsdwhJU0gjpqu2l5ItgdK
+\unrestrict ipzyo6U9TKTWGB7JTqAuPc4DfLyRdtEfEqcfZ8DgH11xu0HGfgIgbRPcAFLC8Cx
 
