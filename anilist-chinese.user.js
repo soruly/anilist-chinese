@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anilist Chinese
 // @namespace    https://github.com/soruly/anilist-chinese
-// @version      3.2026.11.19
+// @version      3.2026.12.19
 // @description  Translate anilist titles to Chinese
 // @author       soruly
 // @grant        none
@@ -8728,7 +8728,9 @@ var database = [
 {id:215835,title:"搖曳馬娘 Full Gate!"},
 {id:215855,title:"ONE PIECE FILM: GOD VALLEY"},
 {id:215856,title:"ONE PIECE FILM: BAAD"},
+{id:215989,title:"堕ちるパート妻 年下男との情事に溺れた果てに…"},
 {id:216170,title:"8月31日的無盡夏天"},
+{id:216171,title:"真面目なキミにハマるカラダ THE ANIMATION"},
 {id:216557,title:"KERORO 軍曹☆"},
 {id:216558,title:"出門走走 Hololive"},
 {id:216623,title:"電影哆啦A夢：大雄的蒸氣時間車"},
@@ -8738,6 +8740,7 @@ var database = [
 {id:216826,title:"如果有紛爭就來找八田"},
 {id:216860,title:"軟軟噗尼寵物小精靈 4"},
 {id:216895,title:"藍色傳承 Welsh & Shedar"},
+{id:216926,title:"お隣の贄"},
 {id:216939,title:"降臨在學校的神明大人"},
 {id:217013,title:"黃泉使者 第二季"},
 {id:217126,title:"名偵探柯南 第 30 號殺人事件"},

@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict gXmMoRyOO5rovKOYcGmT7SVZVvFUnqKYbfRxPW4nLMrrgblTqxTWDmU6o8gEiXn
+\restrict IlpUAxlTrR7jxyjLZQSoCp6Wfzwz1q5k24Xtng2M6QwyOjGmbOJUEd2enO8YE6r
 
 -- Dumped from database version 18.7 (Debian 18.7-1.pgdg13+5)
 -- Dumped by pg_dump version 18.7 (Debian 18.7-1.pgdg13+5)
@@ -8241,6 +8241,9 @@ COPY public.anilist_chinese (id, "json") FROM stdin;
 191884	{"title": {"chinese": "LUPIN THE IIIRD 錢形與兩個雷朋"}, "synonyms_chinese": []}
 110413	{"title": {"chinese": "Lupin III: THE FIRST"}, "synonyms_chinese": []}
 7598	{"title": {"chinese": "Loups=Garous 應避開的狼"}, "synonyms_chinese": []}
+216926	{"title": {"chinese": "お隣の贄"}, "synonyms_chinese": []}
+216171	{"title": {"chinese": "真面目なキミにハマるカラダ THE ANIMATION"}, "synonyms_chinese": []}
+215989	{"title": {"chinese": "堕ちるパート妻 年下男との情事に溺れた果てに…"}, "synonyms_chinese": []}
 169579	{"title": {"chinese": "世界頂尖的暗殺者轉生為異世界貴族 第二季"}, "synonyms_chinese": []}
 211070	{"title": {"chinese": "筆、手銬和事實婚"}, "synonyms_chinese": []}
 210199	{"title": {"chinese": "殺手寓言 第二季"}, "synonyms_chinese": []}
@@ -8787,5 +8790,5 @@ ALTER TABLE ONLY public.anilist_chinese
 -- PostgreSQL database dump complete
 --
 
-\unrestrict gXmMoRyOO5rovKOYcGmT7SVZVvFUnqKYbfRxPW4nLMrrgblTqxTWDmU6o8gEiXn
+\unrestrict IlpUAxlTrR7jxyjLZQSoCp6Wfzwz1q5k24Xtng2M6QwyOjGmbOJUEd2enO8YE6r
 
