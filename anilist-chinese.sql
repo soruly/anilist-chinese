@@ -2,10 +2,10 @@
 -- PostgreSQL database dump
 --
 
-\restrict IlpUAxlTrR7jxyjLZQSoCp6Wfzwz1q5k24Xtng2M6QwyOjGmbOJUEd2enO8YE6r
+\restrict 5FkaN3jfG76sOkxXFlXw6w9dq7J9XIDDlbeu3oWrqog8ajIk6kaqGWLZqSBX0Ow
 
--- Dumped from database version 18.7 (Debian 18.7-1.pgdg13+5)
--- Dumped by pg_dump version 18.7 (Debian 18.7-1.pgdg13+5)
+-- Dumped from database version 19.0 (Debian 19.0-2.pgdg13+1)
+-- Dumped by pg_dump version 19.0 (Debian 19.0-2.pgdg13+1)
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -2047,6 +2047,7 @@ COPY public.anilist_chinese (id, "json") FROM stdin;
 8115	{"title": {"chinese": "歡迎來到宇宙Show"}, "synonyms_chinese": ["歡迎來到宇宙劇場", "歡迎來到宇宙秀", "歡迎來到宇宙世界", "歡迎光臨宇宙秀"]}
 8129	{"title": {"chinese": "海月姬"}, "synonyms_chinese": []}
 8133	{"title": {"chinese": "光之美少女 All Stars DX2 希望之光☆守護彩虹寶石！"}, "synonyms_chinese": []}
+175409	{"title": {"chinese": "終究，與你相戀。"}, "synonyms_chinese": []}
 8142	{"title": {"chinese": "Colorful"}, "synonyms_chinese": ["五彩繽紛", "Colorful 多彩奇幻之旅"]}
 8241	{"title": {"chinese": "Rio RainbowGate!"}, "synonyms_chinese": ["里歐 彩虹之門！", "兔女郎的誘惑"]}
 8246	{"title": {"chinese": "火影忍者劇場版：失落之塔"}, "synonyms_chinese": []}
@@ -2885,6 +2886,7 @@ COPY public.anilist_chinese (id, "json") FROM stdin;
 16894	{"title": {"chinese": "黑子的籃球 2"}, "synonyms_chinese": ["影子籃球員 2", "幻影籃球王 2"]}
 16904	{"title": {"chinese": "K Missing Kings"}, "synonyms_chinese": []}
 16910	{"title": {"chinese": "人魚又上鉤"}, "synonyms_chinese": []}
+151126	{"title": {"chinese": "勇者辭職不幹了 OVA"}, "synonyms_chinese": []}
 16914	{"title": {"chinese": "Chu(治癒)してあげちゃう ~押しかけお姉さんの性交恥療~"}, "synonyms_chinese": []}
 16916	{"title": {"chinese": "黑子的籃球 Tip Off"}, "synonyms_chinese": ["影子籃球員 Tip Off", "幻影籃球王 Tip Off", "黑子的籃球 OVA 1", "黑子的籃球 22.5"]}
 16918	{"title": {"chinese": "銀之匙"}, "synonyms_chinese": ["白銀之匙"]}
@@ -6414,8 +6416,6 @@ COPY public.anilist_chinese (id, "json") FROM stdin;
 151018	{"title": {"chinese": "妻ネトリ3～快楽に堕ちた淫汁教師たち～"}, "synonyms_chinese": []}
 151040	{"title": {"chinese": "Trigun Stampede"}, "synonyms_chinese": ["槍神 STAMPEDE"]}
 151072	{"title": {"chinese": "委員長は催眠アプリを信じてる。"}, "synonyms_chinese": []}
-175409	{"title": {"chinese": "終究，與你相戀。"}, "synonyms_chinese": []}
-151126	{"title": {"chinese": "勇者辭職不幹了 OVA"}, "synonyms_chinese": []}
 151128	{"title": {"chinese": "iii icecrin 2"}, "synonyms_chinese": ["雪雪雪 雪糕君 2", "冰冰冰 冰淇淋君 2"]}
 151189	{"title": {"chinese": "My Home Hero"}, "synonyms_chinese": ["我家的英雄"]}
 151252	{"title": {"chinese": "冰屬性男子與無表情女子"}, "synonyms_chinese": []}
@@ -8790,5 +8790,5 @@ ALTER TABLE ONLY public.anilist_chinese
 -- PostgreSQL database dump complete
 --
 
-\unrestrict IlpUAxlTrR7jxyjLZQSoCp6Wfzwz1q5k24Xtng2M6QwyOjGmbOJUEd2enO8YE6r
+\unrestrict 5FkaN3jfG76sOkxXFlXw6w9dq7J9XIDDlbeu3oWrqog8ajIk6kaqGWLZqSBX0Ow
 
