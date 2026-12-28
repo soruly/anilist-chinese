@@ -3599,6 +3599,11 @@
     "synonyms": []
   },
   {
+    "id": 1093,
+    "title": "美味大挑戰",
+    "synonyms": []
+  },
+  {
     "id": 1094,
     "title": "海賊王 特別篇：海肚臍大冒險",
     "synonyms": []
@@ -43767,6 +43772,11 @@
     "synonyms": []
   },
   {
+    "id": 173334,
+    "title": "淘氣！刀劍亂舞",
+    "synonyms": []
+  },
+  {
     "id": 173335,
     "title": "神椿市建設中。",
     "synonyms": []
@@ -45414,6 +45424,11 @@
     "synonyms": []
   },
   {
+    "id": 183692,
+    "title": "Gundam SEED FREEDOM ZERO",
+    "synonyms": []
+  },
+  {
     "id": 183741,
     "title": "肉園",
     "synonyms": []
@@ -45426,6 +45441,11 @@
   {
     "id": 183743,
     "title": "完堕ちX寝取られ家族 The Animation 〜アナタ、許して。私たち、浮気セックスに本気でハマっちゃったの〜",
+    "synonyms": []
+  },
+  {
+    "id": 183960,
+    "title": "異世界小白玩家 －用 HP1 展開最強最快的迷宮攻略－",
     "synonyms": []
   },
   {
@@ -46325,7 +46345,7 @@
   },
   {
     "id": 188546,
-    "title": "正太哥哥",
+    "title": "我與悠哥哥！",
     "synonyms": []
   },
   {
@@ -46371,6 +46391,11 @@
   {
     "id": 189117,
     "title": "Dr.STONE SCIENCE FUTURE Part 2",
+    "synonyms": []
+  },
+  {
+    "id": 189121,
+    "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
     "synonyms": []
   },
   {
@@ -47573,8 +47598,18 @@
     "synonyms": []
   },
   {
+    "id": 203116,
+    "title": "Charisma",
+    "synonyms": []
+  },
+  {
     "id": 203127,
     "title": "Princess Principal: Crown Handler 第4章 OVA",
+    "synonyms": []
+  },
+  {
+    "id": 203141,
+    "title": "Everyday Host 第二季",
     "synonyms": []
   },
   {
@@ -47735,6 +47770,11 @@
     "synonyms": []
   },
   {
+    "id": 204747,
+    "title": "一拳超人 3 Part 2",
+    "synonyms": []
+  },
+  {
     "id": 205054,
     "title": "轉生惡女的黑歷史 OVA",
     "synonyms": []
@@ -47795,6 +47835,13 @@
     "id": 206249,
     "title": "岩元前輩的推薦",
     "synonyms": []
+  },
+  {
+    "id": 206298,
+    "title": "劇場版 Medalist",
+    "synonyms": [
+      "劇場版 金牌得主"
+    ]
   },
   {
     "id": 206354,
@@ -47864,6 +47911,11 @@
   {
     "id": 206844,
     "title": "麵包寶寶",
+    "synonyms": []
+  },
+  {
+    "id": 206874,
+    "title": "詭秘之主 無面人篇火",
     "synonyms": []
   },
   {
@@ -48174,6 +48226,11 @@
     "synonyms": []
   },
   {
+    "id": 209980,
+    "title": "在異世界獲得超強能力的我，在現實世界照樣無敵 第二季",
+    "synonyms": []
+  },
+  {
     "id": 209981,
     "title": "はーとまーく多め。",
     "synonyms": []
@@ -48206,6 +48263,11 @@
   {
     "id": 210116,
     "title": "彼の知らない秘密を入れて。 The Animation",
+    "synonyms": []
+  },
+  {
+    "id": 210157,
+    "title": "Love Live！蓮之空女學院學園偶像俱樂部",
     "synonyms": []
   },
   {
@@ -48457,8 +48519,10 @@
   },
   {
     "id": 213457,
-    "title": "愚者之夜",
-    "synonyms": []
+    "title": "Fool Night",
+    "synonyms": [
+      "愚者之夜"
+    ]
   },
   {
     "id": 213465,
@@ -48626,6 +48690,11 @@
     "synonyms": []
   },
   {
+    "id": 214055,
+    "title": "虎鶇 -TSUGUMI PROJECT-",
+    "synonyms": []
+  },
+  {
     "id": 214215,
     "title": "事實有時是謊言",
     "synonyms": []
@@ -48671,6 +48740,11 @@
     "synonyms": []
   },
   {
+    "id": 214537,
+    "title": "Cardfight!! Vanguard Veil Lift",
+    "synonyms": []
+  },
+  {
     "id": 214650,
     "title": "魔都精兵的奴隸 第三季",
     "synonyms": []
@@ -48688,6 +48762,11 @@
   {
     "id": 214969,
     "title": "小紅帽，在旅途中遇見屍體",
+    "synonyms": []
+  },
+  {
+    "id": 215695,
+    "title": "定格動畫 毛茸茸大遊行",
     "synonyms": []
   },
   {
@@ -48720,6 +48799,11 @@
   {
     "id": 216171,
     "title": "真面目なキミにハマるカラダ THE ANIMATION",
+    "synonyms": []
+  },
+  {
+    "id": 216404,
+    "title": "再一次的青春",
     "synonyms": []
   },
   {
@@ -48760,6 +48844,11 @@
     "synonyms": []
   },
   {
+    "id": 216858,
+    "title": "春與源 ～70 歲才開始的育兒人生～",
+    "synonyms": []
+  },
+  {
     "id": 216860,
     "title": "軟軟噗尼寵物小精靈 4",
     "synonyms": []
@@ -48780,8 +48869,23 @@
     "synonyms": []
   },
   {
+    "id": 217008,
+    "title": "新 美味大挑戰",
+    "synonyms": []
+  },
+  {
+    "id": 217011,
+    "title": "貓與龍 第二季",
+    "synonyms": []
+  },
+  {
     "id": 217013,
     "title": "黃泉使者 第二季",
+    "synonyms": []
+  },
+  {
+    "id": 217070,
+    "title": "我是不才惡女 第二幕",
     "synonyms": []
   },
   {
@@ -48814,6 +48918,35 @@
   {
     "id": 217333,
     "title": "地獄模式 ～喜歡挑戰特殊成就的玩家在廢設定的異世界成為無雙～ 3rd Season",
+    "synonyms": []
+  },
+  {
+    "id": 217433,
+    "title": "至燃×至死 死神與我的異常之戀",
+    "synonyms": []
+  },
+  {
+    "id": 219237,
+    "title": "Pole Princess!!: Croix du Nord",
+    "synonyms": [
+      "鋼管公主！！ -Croix du Nord-"
+    ]
+  },
+  {
+    "id": 219548,
+    "title": "Spirit Circle",
+    "synonyms": [
+      "Spirit Circle -魂環-"
+    ]
+  },
+  {
+    "id": 219621,
+    "title": "非主流偶像地獄變",
+    "synonyms": []
+  },
+  {
+    "id": 220422,
+    "title": "路人臉千金",
     "synonyms": []
   }
 ]

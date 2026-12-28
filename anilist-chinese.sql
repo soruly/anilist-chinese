@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict Qtz5hhaP1WjYs6Ktwiv6aarJvFi6ioXp1pJQ8mJ7wKadN8enM8uxDOV5cYQwxNy
+\restrict fxpLeZiHqvEgbdJI5uYu612fVGCrMS7WMltA00c5Uif8K6bHGZiRk2svUdDtjaV
 
 -- Dumped from database version 19.0 (Debian 19.0-2.pgdg13+1)
 -- Dumped by pg_dump version 19.0 (Debian 19.0-2.pgdg13+1)
@@ -3664,6 +3664,7 @@ COPY public.anilist_chinese (id, "json") FROM stdin;
 21212	{"title": {"chinese": "劇場版 亞人 第1部 -衝動-"}, "synonyms_chinese": []}
 21213	{"title": {"chinese": "春&夏事件簿～春太與千夏的青春～"}, "synonyms_chinese": ["春&夏推理事件簿", "春太與千夏～春太與千夏共度青春～"]}
 21214	{"title": {"chinese": "輕鬆百合 夏日時光! +"}, "synonyms_chinese": ["輕鬆百合 暑啾時光! +"]}
+213457	{"title": {"chinese": "Fool Night"}, "synonyms_chinese": ["愚者之夜"]}
 21215	{"title": {"chinese": "聖ブリュンヒルデ学園 少女騎士団と純白のパンティ THE ANIMATION"}, "synonyms_chinese": []}
 21217	{"title": {"chinese": "乳色吐息"}, "synonyms_chinese": []}
 21218	{"title": {"chinese": "傳頌之物 虛偽的假面"}, "synonyms_chinese": ["受讚頌者 虛偽的假面"]}
@@ -5485,6 +5486,7 @@ COPY public.anilist_chinese (id, "json") FROM stdin;
 112612	{"title": {"chinese": "光之美少女 Miracle Leap 與大家不可思議的一天"}, "synonyms_chinese": []}
 112625	{"title": {"chinese": "齊木楠雄的災難 Ψ始動篇"}, "synonyms_chinese": []}
 112640	{"title": {"chinese": "傳頌之物 二人的白皇"}, "synonyms_chinese": ["受讚頌者 二人的白皇"]}
+219548	{"title": {"chinese": "Spirit Circle"}, "synonyms_chinese": ["Spirit Circle -魂環-"]}
 112641	{"title": {"chinese": "輝夜姬想讓人告白? ~天才們的戀愛頭腦戰~"}, "synonyms_chinese": ["輝夜大小姐想讓我告白?~天才們的戀愛頭腦戰~"]}
 112649	{"title": {"chinese": "好比是最終迷宮前的少年到新手村生活一般的故事"}, "synonyms_chinese": ["比方說，這是個出身魔王關附近的少年在新手村生活的故事"]}
 112667	{"title": {"chinese": "這是妳與我的最後戰場，或是開創世界的聖戰"}, "synonyms_chinese": []}
@@ -8048,7 +8050,6 @@ COPY public.anilist_chinese (id, "json") FROM stdin;
 129347	{"title": {"chinese": "斗羅大陸 昊天揚威"}, "synonyms_chinese": []}
 170508	{"title": {"chinese": "貓貓的獨語"}, "synonyms_chinese": []}
 154150	{"title": {"chinese": "斗羅大陸 怒世磨戰"}, "synonyms_chinese": []}
-213457	{"title": {"chinese": "愚者之夜"}, "synonyms_chinese": []}
 152213	{"title": {"chinese": "斗羅大陸 奔赴前綫"}, "synonyms_chinese": []}
 120377	{"title": {"chinese": "Cyberpunk Edgerunners"}, "synonyms_chinese": ["電馭叛客：邊緣行者"]}
 156085	{"title": {"chinese": "區區不才，在下野怪"}, "synonyms_chinese": []}
@@ -8339,7 +8340,6 @@ COPY public.anilist_chinese (id, "json") FROM stdin;
 197619	{"title": {"chinese": "結界師的一輪華"}, "synonyms_chinese": []}
 196333	{"title": {"chinese": "平屋慢生活"}, "synonyms_chinese": []}
 195350	{"title": {"chinese": "覺醒吧！貓奴"}, "synonyms_chinese": []}
-188546	{"title": {"chinese": "正太哥哥"}, "synonyms_chinese": []}
 185697	{"title": {"chinese": "ARCANADEA 阿爾卡納蒂亞"}, "synonyms_chinese": []}
 187303	{"title": {"chinese": "巨人大小姐"}, "synonyms_chinese": []}
 177704	{"title": {"chinese": "肌肉魔法使-MASHLE- 三魔對爭神覺者最終試驗篇"}, "synonyms_chinese": []}
@@ -8775,6 +8775,31 @@ COPY public.anilist_chinese (id, "json") FROM stdin;
 143103	{"title": {"chinese": "魔法使之夜"}, "synonyms_chinese": []}
 178972	{"title": {"chinese": "GROTESQQQUE"}, "synonyms_chinese": []}
 208754	{"title": {"chinese": "Unanswered//butterfly: Sword Art Online"}, "synonyms_chinese": []}
+189121	{"title": {"chinese": "BanG Dream! MyGO!!!!! // Ave Mujica"}, "synonyms_chinese": []}
+206298	{"title": {"chinese": "劇場版 Medalist"}, "synonyms_chinese": ["劇場版 金牌得主"]}
+204747	{"title": {"chinese": "一拳超人 3 Part 2"}, "synonyms_chinese": []}
+209980	{"title": {"chinese": "在異世界獲得超強能力的我，在現實世界照樣無敵 第二季"}, "synonyms_chinese": []}
+217070	{"title": {"chinese": "我是不才惡女 第二幕"}, "synonyms_chinese": []}
+206874	{"title": {"chinese": "詭秘之主 無面人篇火"}, "synonyms_chinese": []}
+217011	{"title": {"chinese": "貓與龍 第二季"}, "synonyms_chinese": []}
+216858	{"title": {"chinese": "春與源 ～70 歲才開始的育兒人生～"}, "synonyms_chinese": []}
+217008	{"title": {"chinese": "新 美味大挑戰"}, "synonyms_chinese": []}
+1093	{"title": {"chinese": "美味大挑戰"}, "synonyms_chinese": []}
+217433	{"title": {"chinese": "至燃×至死 死神與我的異常之戀"}, "synonyms_chinese": []}
+173334	{"title": {"chinese": "淘氣！刀劍亂舞"}, "synonyms_chinese": []}
+214055	{"title": {"chinese": "虎鶇 -TSUGUMI PROJECT-"}, "synonyms_chinese": []}
+203116	{"title": {"chinese": "Charisma"}, "synonyms_chinese": []}
+220422	{"title": {"chinese": "路人臉千金"}, "synonyms_chinese": []}
+183960	{"title": {"chinese": "異世界小白玩家 －用 HP1 展開最強最快的迷宮攻略－"}, "synonyms_chinese": []}
+216404	{"title": {"chinese": "再一次的青春"}, "synonyms_chinese": []}
+214537	{"title": {"chinese": "Cardfight!! Vanguard Veil Lift"}, "synonyms_chinese": []}
+188546	{"title": {"chinese": "我與悠哥哥！"}, "synonyms_chinese": []}
+210157	{"title": {"chinese": "Love Live！蓮之空女學院學園偶像俱樂部"}, "synonyms_chinese": []}
+215695	{"title": {"chinese": "定格動畫 毛茸茸大遊行"}, "synonyms_chinese": []}
+203141	{"title": {"chinese": "Everyday Host 第二季"}, "synonyms_chinese": []}
+183692	{"title": {"chinese": "Gundam SEED FREEDOM ZERO"}, "synonyms_chinese": []}
+219237	{"title": {"chinese": "Pole Princess!!: Croix du Nord"}, "synonyms_chinese": ["鋼管公主！！ -Croix du Nord-"]}
+219621	{"title": {"chinese": "非主流偶像地獄變"}, "synonyms_chinese": []}
 \.
 
 
@@ -8790,5 +8815,5 @@ ALTER TABLE ONLY public.anilist_chinese
 -- PostgreSQL database dump complete
 --
 
-\unrestrict Qtz5hhaP1WjYs6Ktwiv6aarJvFi6ioXp1pJQ8mJ7wKadN8enM8uxDOV5cYQwxNy
+\unrestrict fxpLeZiHqvEgbdJI5uYu612fVGCrMS7WMltA00c5Uif8K6bHGZiRk2svUdDtjaV
 
