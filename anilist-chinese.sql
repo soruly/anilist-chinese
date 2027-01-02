@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict 3pi6d0FCBGrIwnqph6rQwEG12YmUYemdYjkSFnba9zXWxp8OqUr0jYDYVSaCwwV
+\restrict Dy3ef9b9H08I4SoPBoo3tQxJUzZWkF0vFfdlLhfP4nMJZPMVGbjITOFTLmtVbW1
 
 -- Dumped from database version 19.0 (Debian 19.0-2.pgdg13+1)
 -- Dumped by pg_dump version 19.0 (Debian 19.0-2.pgdg13+1)
@@ -8781,6 +8781,7 @@ COPY public.anilist_chinese (id, "json") FROM stdin;
 209980	{"title": {"chinese": "在異世界獲得超強能力的我，在現實世界照樣無敵 第二季"}, "synonyms_chinese": []}
 217070	{"title": {"chinese": "我是不才惡女 第二幕"}, "synonyms_chinese": []}
 206874	{"title": {"chinese": "詭秘之主 無面人篇火"}, "synonyms_chinese": []}
+195448	{"title": {"chinese": "物語系列 Off & Monster Season 業物語 火憐逢我"}, "synonyms_chinese": []}
 217011	{"title": {"chinese": "貓與龍 第二季"}, "synonyms_chinese": []}
 216858	{"title": {"chinese": "春與源 ～70 歲才開始的育兒人生～"}, "synonyms_chinese": []}
 217008	{"title": {"chinese": "新 美味大挑戰"}, "synonyms_chinese": []}
@@ -8815,5 +8816,5 @@ ALTER TABLE ONLY public.anilist_chinese
 -- PostgreSQL database dump complete
 --
 
-\unrestrict 3pi6d0FCBGrIwnqph6rQwEG12YmUYemdYjkSFnba9zXWxp8OqUr0jYDYVSaCwwV
+\unrestrict Dy3ef9b9H08I4SoPBoo3tQxJUzZWkF0vFfdlLhfP4nMJZPMVGbjITOFTLmtVbW1
 

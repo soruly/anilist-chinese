@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anilist Chinese
 // @namespace    https://github.com/soruly/anilist-chinese
-// @version      3.2026.12.28
+// @version      3.2027.1.2
 // @description  Translate anilist titles to Chinese
 // @author       soruly
 // @grant        none
@@ -8366,6 +8366,7 @@ var database = [
 {id:195360,title:"ハニーブロンド2"},
 {id:195384,title:"迷宮的栞"},
 {id:195436,title:"給性別為「蒙娜麗莎」的你。"},
+{id:195448,title:"物語系列 Off & Monster Season 業物語 火憐逢我"},
 {id:195494,title:"家 —成年的分界線—"},
 {id:195515,title:"身為魔族的我 想向勇者小隊的可愛女孩告白"},
 {id:195516,title:"藥師少女的獨語 第三季"},
